@@ -1,0 +1,17 @@
+{
+  "project": "SENTISIA",
+  "description": "Analisis Sentimen Bahasa Indonesia",
+  "dataset": "IndoNLU SmSA",
+  "best_model": "SVM",
+  "label_order": [
+    "positive",
+    "neutral",
+    "negative"
+  ],
+  "test_metrics": {
+    "Accuracy": 0.808,
+    "Precision Macro": 0.8002634065674462,
+    "Recall Macro": 0.7386963526669409,
+    "F1 Macro": 0.7522908046760878
+  }
+}
